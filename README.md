@@ -1,0 +1,2 @@
+# Term-Deposit-Subscription-Prediction-Bank-Marketing-
+This project predicts  customer will subscribe to a term deposit using the UCI Bank Marketing Dataset. It involves data preprocessing, categorical encoding, and training models like Logistic Regression and Random Forest. Model performance is evaluated with Confusion Matrix, F1-Score, and ROC Curve, while SHAP and LIME provide explainable insights.
